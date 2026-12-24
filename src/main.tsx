@@ -4,6 +4,7 @@ import "./index.css";
 import App from "./App.tsx";
 import WorkPage from "./views/WorkPage.tsx";
 import AboutPage from "./views/AboutPage.tsx";
+import ShipPage from "./views/ShipPage.tsx";
 import NotFoundPage from "./views/NotFoundPage.tsx";
 import { LANGS, LangProvider, LangSwitch, localePath, type Lang } from "./lib/i18n.tsx";
 
@@ -11,6 +12,7 @@ const PAGES: Array<[path: string, page: () => React.ReactNode]> = [
   ["/", () => <App />],
   ["/work", () => <WorkPage />],
   ["/about", () => <AboutPage />],
+  ["/ship", () => <ShipPage />],
 ];
 
 // Each page once per language: "/work" (en) and "/es/work" (es), each
